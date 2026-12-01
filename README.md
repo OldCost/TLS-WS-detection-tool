@@ -1,4 +1,4 @@
-# TLS, WebSocket & IP Audit Inspector
+# TLS, WebSocket Audit Inspector
 
 A lightweight CLI tool built in Python that checks TLS certificate/handshake details, WebSocket (`ws://` / `wss://`) handshake connectivity, IP/ASN/GeoIP intelligence, Cloudflare detection, Claude access heuristic evaluation, DNS resolver comparison, and generates an HTML audit report.
 
